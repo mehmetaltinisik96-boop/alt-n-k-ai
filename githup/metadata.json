@@ -1,0 +1,7 @@
+{
+  "name": "MEHMET ALTINIŞIK AI",
+  "description": "Profesyonel kalitede görseller oluşturabilen, gelişmiş yapay zeka destekli bir görsel tasarım asistanı.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
